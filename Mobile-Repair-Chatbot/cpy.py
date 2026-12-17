@@ -42,7 +42,7 @@ pages = loader.load()
 # 4. TEXT SPLITTING
 
 text_splitter = RecursiveCharacterTextSplitter(
-    chunk_size=150,
+    chunk_size=100,
     chunk_overlap=50
 )
 
