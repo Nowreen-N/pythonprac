@@ -28,11 +28,15 @@ llm = ChatGroq(
 
 # 3. LOAD PDF DOCUMENT
 
+# 3. LOAD PDF DOCUMENT
+
 from pathlib import Path
 
 pdf_path = Path(__file__).parent / "mobile_phone_repair_shop.pdf"
 
 loader = PyPDFLoader(str(pdf_path))
+
+pages = loader.load()
 
 
 # 4. TEXT SPLITTING
